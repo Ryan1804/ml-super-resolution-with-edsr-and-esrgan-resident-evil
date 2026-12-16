@@ -11,7 +11,8 @@ models/
 results/
 logs/
 data/
-results/src/models/pretrained/
+results/
+src/models/pretrained/
 
 .idea/
 
