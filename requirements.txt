@@ -1,0 +1,12 @@
+# PyTorch/torchvision are installed separately by setup_env.py (CPU or CUDA).
+# Direct dependencies only; Python 3.11/3.12 x64 recommended.
+numpy==2.3.5
+pandas==2.2.3
+pillow==12.3.0
+matplotlib==3.10.8
+scipy==1.17.0
+torchmetrics==1.9.0
+lpips==0.1.4
+ipykernel==7.2.0
+jupyterlab==4.5.3
+nbformat==5.10.4
